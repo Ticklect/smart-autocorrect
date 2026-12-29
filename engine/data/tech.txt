@@ -1,0 +1,33 @@
+accel aimassist antialiasing autoexec autofill autocomplete autocorrect autosave
+backend backends backport bind binds bitmap blockchain bluetooth bot bots browser
+bugfix buildable changelog chatbot checkbox checkboxes chipset cli clipboard cmd
+codebase codec codecs config configs cooldown cooldowns copilot cpu cpus crosshair
+css ctrl cuda customizable datasource datacenter debug debugger debugging dev devs
+devtools dialog dns docker docs dotfiles dropdown dropdowns drm dualboot egui
+emoji emojis emulator emulators endpoint endpoints exe ffmpeg firmware fork forks
+frontend fullscreen gamepad gamepads gameplay gamer gamers gaming gif git gpu gpus
+haptic haptics hardware hdr hotfix hotkey hotkeys html http https ide input inputs
+installer json kbm keybind keybinds keycap keycaps keymap keypress keyup keydown
+laggy localhost login logout lts malware markdown mcp mod mods modded modding
+multiplayer mutex npm npx offline online openai overlay overlays parser pathfinding
+payload plugin plugins polyfill powershell prefetch preset presets preview previews
+prompt prompts pr prs python qol quad ram readme realtime reboot recompile refactor
+reinstall repo repos retry retries rollback runtime sandbox screenshot screenshots
+sdk shader shaders shell shortcut shortcuts simulator singleplayer smartphone
+snowflake software spam spawn sql startup stream streamer streaming subagent subagents
+subfolder subfolders subreddit sync taskbar teardown telemetry terminal terminals
+textbox thread threads timeout token tokens toolbar tooltip tooltips touchscreen
+touchpad trackpad ui uninstall update updates upload uploads uptime url urls usb
+username usernames utf ux viewport vpn vram websocket wifi winapi workflow workflows
+workspace workspaces worktree worktrees xml yaml zip
+dlc dpi dxvk fg fps framegen framerate framerates fsr gta latency lod loot
+matchmaking minecraft mmorpg mob mobs motionblur mp npc npcs pvp radv
+raytracing redstone remaster render renderer rendering respawn rgb rpcs
+rtx shadps sprint stutter stutters stuttering texture textures upscaling vkd vsync
+wallhack widescreen windowed xbox xinput xp
+AMD Android Apple Astra Blender Chrome Claude Codex DirectX Discord DLSS DualSense
+Firefox GB GitHub GitLab Helium Java JavaScript Linux 
+Microsoft NVIDIA OpenGL PlayStation RDNA Reddit Roblox Rust Spotify Steam 
+TypeScript Unity Unreal Vulkan Windows YouTube
+dll dlls modder modders modding modded modpack exe exes async stdout config configs
+splitter splitters adapter adapters dongle dongles microcontroller microcontrollers
