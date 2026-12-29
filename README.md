@@ -23,8 +23,8 @@ It leaves slang, stretched words and anything it isn't sure about as you typed t
 
 ## Get started
 
-1. [Download the zip](../../releases/latest) and unzip it into a folder you'll keep, such as Documents.
-2. Open `smart-autocorrect.exe`. A blue tick appears near the clock, maybe behind the small arrow.
+1. [Download](../../releases/latest) `smart-autocorrect.exe` and move it into its own folder, such as one in Documents. It keeps its settings files next to it. (The zip is the same program with the guide and licences.)
+2. Open it. A blue tick appears near the clock, maybe behind the small arrow.
 3. Click the tick and choose **Start with Windows** if you want it always on.
 
 Windows may warn you the first time, because the app isn't signed. If you'd rather not trust a download, [build it yourself](#build-it-yourself).
