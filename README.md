@@ -9,7 +9,7 @@
   <a href="docs/GUIDE.md"><b>Guide</b></a>
 </p>
 
-Your phone fixes your typing. Your PC mostly doesn't. Smart Autocorrect is a small Windows 11 app that sits by the clock and fixes typos in nearly every app: browsers, chats, notes, documents.
+Your phone fixes your typing. Your PC doesn't. Smart Autocorrect is a small Windows 11 app that sits by the clock and fixes typos in nearly every app: browsers, chats, notes, documents.
 
 | You type | You get |
 |---|---|
