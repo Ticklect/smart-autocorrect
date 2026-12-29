@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="assets/promo.mp4"><img src="assets/preview.webp" alt="Smart Autocorrect fixing typos as they're typed. Click to watch the video." width="100%"></a>
+  <a href="https://cdn.jsdelivr.net/gh/Ticklect/smart-autocorrect@main/assets/promo.mp4"><img src="assets/preview.webp" alt="Smart Autocorrect fixing typos as they're typed. Click to watch the video." width="100%"></a>
 </p>
 
 <p align="center">
   <a href="../../releases/latest"><b>Download</b></a> ·
-  <a href="assets/promo.mp4"><b>Watch with sound</b></a> ·
+  <a href="https://cdn.jsdelivr.net/gh/Ticklect/smart-autocorrect@main/assets/promo.mp4"><b>Watch with sound</b></a> ·
   <a href="#make-it-yours"><b>Make it yours</b></a> ·
   <a href="docs/GUIDE.md"><b>Guide</b></a>
 </p>
