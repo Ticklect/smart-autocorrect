@@ -1,9 +1,10 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Smart Autocorrect. Fixes your typos as you type, all over Windows." width="100%">
+  <a href="assets/promo.mp4"><img src="assets/preview.webp" alt="Smart Autocorrect fixing typos as they're typed. Click to watch the video." width="100%"></a>
 </p>
 
 <p align="center">
   <a href="../../releases/latest"><b>Download</b></a> ·
+  <a href="assets/promo.mp4"><b>Watch with sound</b></a> ·
   <a href="#make-it-yours"><b>Make it yours</b></a> ·
   <a href="docs/GUIDE.md"><b>Guide</b></a>
 </p>
@@ -104,3 +105,5 @@ The program is then `target/release/smart-autocorrect.exe`. `engine/` decides wh
 ## Licence
 
 The code is under the [MIT licence](LICENSE). The dictionaries and word lists are other people's work under their own licences, some of which ask you to share changes the same way. See [third-party notices](THIRD-PARTY-NOTICES.md).
+
+Music in the video: ["Everyday (Original Mix)"](https://www.jamendo.com/track/1674217) by Spencer Newton, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), shortened and mixed with sound effects.

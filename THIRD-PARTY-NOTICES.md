@@ -13,3 +13,5 @@ The code is under the [MIT licence](LICENSE). The word data is not: these files,
 The build script turns these files into the lookup tables inside the program. All the files and the script are in this repository, so anyone can change the data and build the program again. [SOURCES.md](engine/data/SOURCES.md) has the details and what was changed.
 
 The program also uses the [windows](https://github.com/microsoft/windows-rs) crates by Microsoft, under MIT or Apache-2.0.
+
+The video in `assets/promo.mp4` uses ["Everyday (Original Mix)"](https://www.jamendo.com/track/1674217) by Spencer Newton, under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). It was shortened and mixed with sound effects.
